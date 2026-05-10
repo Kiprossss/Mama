@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днём Матери ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>С Днём Матери, Мама ❤️</h1>
+    <div class="subtitle" id="typewriter"></div>
+
+    <div class="photo-frame">
+        <img src="mama.jpg" alt="Мама">
+    </div>
+
+    <div class="message-box">
+        <p>
+            Дорогая мама,<br><br>
+            Сегодня день, когда мы хотим сказать тебе спасибо за всю твою любовь, заботу и бесконечное терпение.
+        </p>
+
+        <div class="russian">
+            Спасибо тебе за твою любовь и терпение к нам.
+        </div>
+
+        <p>
+            Ты сердце нашей семьи, наш свет и наша опора.
+            Благодаря тебе наш мир наполнен теплом.
+        </p>
+
+        <p>
+            Спасибо за каждую улыбку, за каждую жертву и за всё, что ты делаешь для нас каждый день.
+        </p>
+
+        <div class="signature">
+            С бесконечной любовью,<br>
+            Ciprian и Evy ❤️
+        </div>
+
+        <div class="buttons">
+            <button onclick="showMessage()">💌</button>
+            <button onclick="playMusic()">🎵</button>
+            <button onclick="heartExplosion()">❤️</button>
+        </div>
+
+        <div id="randomMessage"></div>
+    </div>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

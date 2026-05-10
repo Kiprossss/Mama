@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(-45deg, #ffd6e8, #fff0f5, #ffe4e1, #ffeef7);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    overflow-x: hidden;
+    color: #5a2a40;
+}
+
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    min-height: 100vh;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 4rem;
+    color: #d81b60;
+    margin-top: 30px;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    min-height: 40px;
+}
+
+.photo-frame {
+    width: 340px;
+    height: 440px;
+    margin: auto;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 10px solid white;
+    box-shadow: 0 0 40px rgba(233,30,99,0.4);
+    animation: float 4s ease-in-out infinite;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.message-box {
+    max-width: 850px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.85);
+    padding: 35px;
+    border-radius: 25px;
+}
+
+.message-box p {
+    font-size: 1.3rem;
+    line-height: 1.8;
+}
+
+.russian {
+    color: #e91e63;
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.signature {
+    margin-top: 25px;
+    font-size: 1.4rem;
+}
+
+button {
+    padding: 15px 28px;
+    margin: 10px;
+    border: none;
+    border-radius: 50px;
+    background: #e91e63;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #c2185b;
+}
+
+#randomMessage {
+    margin-top: 25px;
+    font-size: 1.4rem;
+    color: #c2185b;
+    min-height: 60px;
+}
+
+.heart {
+    position: fixed;
+    font-size: 24px;
+    animation: rise 8s linear forwards;
+}
+
+@keyframes rise {
+    from {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+}
