@@ -1,3 +1,19 @@
+import { useEffect, useState } from 'react';
+
+export default function MothersDayApp() {
+  const [deferredPrompt, setDeferredPrompt] = useState(null);
+
+  useEffect(() => {
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      setDeferredPrompt(e);
+      setTimeout(() => {
+        if (window.confirm('Хотите установить это приложение? ❤️')) {
+          e.prompt();
+        }
+      }, 1000);
+    });
+  }, []);
 const messages = [
     "Ты наше самое большое счастье ❤️",
     "Спасибо за твою бесконечную заботу 🌷",
